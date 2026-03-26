@@ -1,0 +1,114 @@
+main{
+  
+  width: 1500px;  
+}
+.parent{
+    width: 1500px;
+    background-color: black;
+    height: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 0px;
+    z-index: 100;
+}
+
+.image{
+    height: 480px;
+    width: 1500px;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.cafe{
+    position: relative;
+}
+#the{
+position: absolute;
+top: -477px;
+left: 650px;
+color: white;
+font-size:80px;
+}
+#cafe{
+ position: absolute;
+top: -400px;
+ left: 630px;
+color: white;
+font-size:80px;
+
+}
+#open{
+    position: absolute;
+    top: -85px;
+    margin-left: 10px;
+    background-color: black;
+    color: white;
+    height: 20px;
+    width: 200px;
+    padding: 8px;
+}
+#about , #menu , #where , #send{
+ background-color: black;
+    color: white;
+    height: 20px;
+    width: 200px;
+    padding: 8px;
+}
+.child1 {
+    width: 700px;
+    margin-left: 350px;
+}
+#text1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#text2{
+    background-color: rgb(234, 238, 241);
+    width: 700px;
+    height: 100px;
+}
+img{
+    width: 100%;
+}
+.child2{
+ width: 700px;
+    margin-left: 350px;
+    border: 2px rgb(157, 138, 138) solid;
+    position: relative;
+    height: 645px;
+    padding: 10px;
+}
+
+#eat{
+    background-color: rgb(67, 57, 57);
+    color: white;
+    height: 20px;
+    width: 200px;
+    padding: 8px;
+    padding-left: 150px;
+}
+#drink{
+    color: black;
+    padding-left:530px ;
+    position: absolute;
+    top: 22px;   
+}
+.child2 p{
+    color: rgb(116, 104, 104);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input{
+    height: 40px;
+}
+.footer{
+    position: relative;
+}
+.last{
+    width: 1500px;
+    height: 130px;
+    background-color: beige;
+    position: absolute;
+    top: 1700px;
+}
